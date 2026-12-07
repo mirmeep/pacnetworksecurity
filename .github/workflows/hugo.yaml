@@ -104,29 +104,14 @@ jobs:
             npm ci
           fi
 
-      - name: Cache restore
-        id: cache-restore
-        uses: actions/cache/restore@v6
-        with:
-          path: ${{ runner.temp }}/.cache/hugo
-          key: hugo-${{ github.run_id }}
-          restore-keys: hugo-
-
       - name: Build
         run: |
           echo "Building the project..."
           hugo build \
             --gc \
             --minify \
-            --baseURL "${{ steps.pages.outputs.base_url }}/" \
-            --cacheDir "${{ runner.temp }}/.cache/hugo"
-
-      - name: Cache save
-        uses: actions/cache/save@v6
-        with:
-          path: ${{ runner.temp }}/.cache/hugo
-          key: ${{ steps.cache-restore.outputs.cache-primary-key }}
-
+            --baseURL "${{ steps.pages.outputs.base_url }}/"
+            
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
         with:
