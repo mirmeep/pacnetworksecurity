@@ -20,7 +20,7 @@ enableRobotsTXT = true
   #shortname = "your-disqus-shortname"
 
 [params]
-showBlog = true
+showBlog = false
 mainSections = ['blog']
 googleFonts = true
 
@@ -76,29 +76,29 @@ googleFonts = true
   #loading = "lazy"
 
 [menu]
-  [[menu.main]]
-  identifier = "products"
-  name = "Products"
-  url = "/products/"
-  weight = 1
+  # [[menu.main]]
+  # identifier = "products"
+  # name = "Products"
+  # url = "/products/"
+  # weight = 1
 
-  [[menu.main]]
-  identifier = "blog"
-  name = "Blog"
-  url = "/blog/"
-  weight = 2
+  # [[menu.main]]
+  # identifier = "blog"
+  # name = "Blog"
+  # url = "/blog/"
+  # weight = 2
 
-  [[menu.main]]
-  identifier = "about"
-  name = "About"
-  url = "/about/"
-  weight = 3
+  # [[menu.main]]
+  # identifier = "about"
+  # name = "About"
+  # url = "/about/"
+  # weight = 3
 
-  [[menu.main]]
-  identifier = "contact"
-  name = "Contact"
-  url = "/contact/"
-  weight = 4
+  # [[menu.main]]
+  # identifier = "contact"
+  # name = "Contact"
+  # url = "/contact/"
+  # weight = 4
 
   # Footer Menu
   [[menu.footer]]
@@ -106,11 +106,11 @@ googleFonts = true
   url = "/"
   weight = 1
 
-  [[menu.footer]]
-  name = "Github"
-  url = "https://github.com/opera7133/tella"
-  #pre = "<i class='bi bi-github text-2xl'></i>"
-  weight = 2
+  # [[menu.footer]]
+  # name = "Github"
+  # url = "https://github.com/opera7133/tella"
+  # #pre = "<i class='bi bi-github text-2xl'></i>"
+  # weight = 2
 
 [taxonomies]
 category = "categories"
